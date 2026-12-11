@@ -1,58 +1,111 @@
-# Barotrauma Alpha (Godot port): завантаження
+<p align="center">
+  <img src="docs/banner.jpg" alt="Barotrauma Alpha: неофіційний порт Barotrauma на Godot 4" width="100%">
+</p>
 
-Неофіційний порт Barotrauma на Godot. Не пов'язаний з FakeFish / Undertow Games / Daedalic. Лише для власників гри в Steam: ассетів гри тут немає.
+<p align="center">
+  <a href="https://github.com/HustonUA-Job/barotrauma-godot-releases/releases/latest"><img alt="Остання версія" src="https://img.shields.io/github/v/release/HustonUA-Job/barotrauma-godot-releases?label=%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F&color=2ea37a&style=for-the-badge"></a>
+  <a href="https://github.com/HustonUA-Job/barotrauma-godot-releases/releases"><img alt="Завантаження" src="https://img.shields.io/github/downloads/HustonUA-Job/barotrauma-godot-releases/total?label=%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D1%8C&color=1f6f5c&style=for-the-badge"></a>
+  <img alt="Barotrauma 1.15.38.1" src="https://img.shields.io/badge/Barotrauma-1.15.38.1-3a7d8c?style=for-the-badge">
+  <img alt="Godot 4.7" src="https://img.shields.io/badge/Godot-4.7_.NET-478cbf?style=for-the-badge&logo=godotengine&logoColor=white">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-x64-0078d4?style=for-the-badge&logo=windows&logoColor=white">
+</p>
+
+<p align="center">
+  <b>Та сама Barotrauma: ваші сейви, моди, Workshop і ванільні сервери, але на рушії Godot, з Vulkan і на всіх ядрах процесора.</b><br>
+  <sub>Неофіційна фанатська модифікація. Не пов'язана з FakeFish, Undertow Games чи Daedalic. Лише для власників гри в Steam.</sub>
+</p>
+
+---
+
+## 🚀 Встановлення: один рядок у Steam
+
+1. **Steam → Бібліотека → Barotrauma →** правий клік → **Властивості → Загальні → Параметри запуску**.
+2. Вставте рядок повністю:
 
 ```
-Barotrauma Alpha — неофіційний порт Barotrauma на рушій Godot
-==============================================================
-
-Це НЕОФІЦІЙНА модифікована версія Barotrauma, не пов'язана з FakeFish / Undertow Games / Daedalic.
-Лише для тих, хто має гру в Steam: ассетів гри тут немає, порт читає їх з вашої встановленої копії.
-
-Що потрібно
------------
-- Barotrauma у Steam (версія 1.15.38.1, як у порта; інакше сервери відмовлять у підключенні).
-- Відеокарта з Vulkan.
-- .NET і Godot встановлювати НЕ треба: усе вже всередині.
-
-Встановлення: один рядок у Steam
---------------------------------
-1. Steam -> Бібліотека -> Barotrauma -> правий клік -> Властивості -> Загальні -> Параметри запуску.
-2. Вставте цей рядок повністю:
-
-   powershell -nop -ep bypass -c "iex(irm 'https://raw.githubusercontent.com/HustonUA-Job/barotrauma-godot-releases/main/launch.ps1')" # %command%
-
-3. Натисніть «Грати». Першого разу порт завантажиться сам (у %LOCALAPPDATA%\BarotraumaGodot), далі
-   нові версії теж завантажуються самі. Без інтернету запускається вже встановлена версія.
-
-Щоб повернутися до звичайної гри, просто очистіть параметри запуску.
-
-Вручну (без завантажувача): розпакуйте BarotraumaGodot.zip у будь-яку теку, але НЕ в теку гри, і вставте
-в параметри запуску:  "D:\BarotraumaGodot\BarotraumaGodot.exe" -- %command%
-
-Корисно знати
--------------
-- Порт використовує ті самі налаштування, сейви та моди, що й звичайна гра. Перед першим запуском
-  зробіть копію файлу config_player.xml з теки гри.
-- Мультиплеєр, запрошення друзів у Steam і Workshop працюють як завжди.
-- Можна запускати і без Steam (наприклад, ярликом на BarotraumaGodot.exe): порт пам'ятає теку гри з
-  останнього запуску. Або запишіть шлях до гри в файл game_dir.txt поруч із BarotraumaGodot.exe.
-- Якщо щось зламалося: журнал лежить у %APPDATA%\Godot\app_userdata\Barotrauma\logs\
-
---------------------------------------------------------------
-
-Barotrauma Alpha — unofficial Godot port of Barotrauma (English)
-
-UNOFFICIAL modified version, not affiliated with FakeFish / Undertow Games / Daedalic. For owners of the game
-only: no game assets are included, they are read from your own Steam install.
-
-Steam -> Library -> Barotrauma -> right click -> Properties -> General -> Launch Options, paste:
-
-   powershell -nop -ep bypass -c "iex(irm 'https://raw.githubusercontent.com/HustonUA-Job/barotrauma-godot-releases/main/launch.ps1')" # %command%
-
-Press Play: the port downloads itself the first time (and its updates later) into %LOCALAPPDATA%\BarotraumaGodot.
-Clear the launch options to go back to the vanilla game.
-
-The port shares config, saves and mods with the vanilla game: back up config_player.xml first.
-Your game must be version 1.15.38.1 to join servers.
+powershell -nop -ep bypass -c "iex(irm 'https://raw.githubusercontent.com/HustonUA-Job/barotrauma-godot-releases/main/launch.ps1')" # %command%
 ```
+
+3. Натисніть **«Грати»**. Готово.
+
+Першого разу порт завантажиться сам у `%LOCALAPPDATA%\BarotraumaGodot`. Нові версії теж ставляться самі, а без інтернету
+запускається вже встановлена. **Щоб повернутися до звичайної гри, очистіть параметри запуску.**
+
+> [!TIP]
+> Перед першим запуском зробіть копію `config_player.xml` з теки гри: порт користується тими самими налаштуваннями, сейвами й модами.
+
+<details>
+<summary><b>Встановити вручну, без завантажувача</b></summary>
+
+1. Завантажте `BarotraumaGodot.zip` з [останнього релізу](https://github.com/HustonUA-Job/barotrauma-godot-releases/releases/latest).
+2. Розпакуйте в будь-яку теку, **але не в теку гри**, наприклад `D:\BarotraumaGodot`.
+3. У параметрах запуску Steam:
+   ```
+   "D:\BarotraumaGodot\BarotraumaGodot.exe" -- %command%
+   ```
+</details>
+
+## 📸 Скріншоти
+
+<p align="center">
+  <img src="docs/gameplay-1.jpg" width="49%" alt="Підлодка біля аванпоста, з оверлеєм продуктивності порту">
+  <img src="docs/gameplay-2.jpg" width="49%" alt="Екіпаж на борту, з оверлеєм продуктивності порту">
+</p>
+<p align="center">
+  <img src="docs/loading.jpg" width="70%" alt="Екран завантаження кампанії">
+</p>
+<p align="center"><sub>На скріншотах увімкнено оверлей продуктивності порту: таймінги гри, фізики, світла й завантаження кожного ядра.</sub></p>
+
+## ✨ Що всередині
+
+| | |
+|---|---|
+| 🎮 **Гра без змін** | Код Barotrauma компілюється з офіційних вихідників без правок. Замінено лише «двигун»: MonoGame → Godot 4 (Vulkan). |
+| 🌐 **Ванільний мультиплеєр** | Підключення до звичайних серверів, запрошення друзів у Steam, Workshop. Версія гри має збігатися (зараз 1.15.38.1). |
+| 🧵 **Усі ядра процесора** | Датчики, логіка, вентиляція, реле, батареї та ін. оновлюються паралельно; статус-ефекти перевіряються наперед на всіх ядрах; тіні ламп рахуються паралельно; багатоядерне прибирання пам'яті. |
+| 🧩 **Моди** | Звичайні XML-моди, C#-плагіни, LuaCs і DLC. Окремо виправлено скасування ефектів через `<LuaHook>`, від якого залежать, наприклад, Real Sonar. |
+| 💬 **Статус у Discord** | Локація, глибина, місія, професія й стан екіпажу, а друзі можуть приєднатися кнопкою «Join». |
+| ⚙️ **Налаштування порту в меню** | *Налаштування → Ігровий процес → «Порт на Godot»*: паралельні предмети, фізика, LOD, ліміт FPS у фоні. |
+| 📈 **Інструменти** | Оверлей продуктивності, звіт «хто гальмує» по модах і предметах (**Ctrl+Shift+F10**), розширена консоль F3 з пошуком і фільтрами. |
+
+## ❓ Питання
+
+<details>
+<summary><b>Це безпечно? Що робить цей рядок?</b></summary>
+
+Він запускає [`launch.ps1`](launch.ps1) з цього репозиторію: скрипт завантажує архів з [релізів](https://github.com/HustonUA-Job/barotrauma-godot-releases/releases)
+у `%LOCALAPPDATA%\BarotraumaGodot` і запускає `BarotraumaGodot.exe`, передаючи йому шлях до гри, який підставляє Steam.
+Скрипт короткий, його можна прочитати перед запуском. Тека гри не змінюється.
+</details>
+
+<details>
+<summary><b>Чи треба встановлювати .NET або Godot?</b></summary>
+
+Ні, усе потрібне вже є в архіві.
+</details>
+
+<details>
+<summary><b>Не можу підключитися до сервера</b></summary>
+
+Порт має збігатися з версією гри в Steam (зараз **1.15.38.1**). Коли гра оновлюється, зачекайте на нову версію порту: вона встановиться сама.
+</details>
+
+<details>
+<summary><b>Гра не запускається або вилітає</b></summary>
+
+Потрібна відеокарта з підтримкою Vulkan. Журнал лежить у `%APPDATA%\Godot\app_userdata\Barotrauma\logs\`: надішліть його розробнику.
+</details>
+
+<details>
+<summary><b>Як повернути звичайну гру?</b></summary>
+
+Очистіть параметри запуску в Steam. Щоб видалити порт повністю, видаліть теку `%LOCALAPPDATA%\BarotraumaGodot`.
+</details>
+
+## ⚖️ Правове
+
+Barotrauma © FakeFish Ltd. та Undertow Games, видавець Daedalic Entertainment. Це **неофіційна некомерційна модифікація**
+відповідно до EULA гри: ассетів гри в архіві немає, вони читаються з вашої власної копії, придбаної в Steam.
+
+Іконка порту містить логотип Godot від Andrea Calabró, ліцензія [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Рушій [Godot Engine](https://godotengine.org) поширюється за ліцензією MIT.
