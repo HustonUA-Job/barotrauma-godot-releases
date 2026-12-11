@@ -64,8 +64,14 @@ try {
 } catch {
     if (Test-Path $Exe) { Say "Не вдалося перевірити оновлення ($($_.Exception.Message)), запускаю встановлену версію." }
     else {
-        Say "Не вдалося завантажити порт: $($_.Exception.Message)"
-        Say "Перевірте інтернет і спробуйте ще раз. Натисніть Enter, щоб закрити."
+        $status = try { [int]$_.Exception.Response.StatusCode } catch { 0 }
+        if ($status -eq 404) {
+            Say "Порт ще не викладено: у https://github.com/$Repo/releases немає жодного релізу. Спробуйте пізніше."
+            Say "Натисніть Enter, щоб закрити."
+        } else {
+            Say "Не вдалося завантажити порт: $($_.Exception.Message)"
+            Say "Перевірте інтернет і спробуйте ще раз. Натисніть Enter, щоб закрити."
+        }
         Read-Host | Out-Null
         exit 1
     }
